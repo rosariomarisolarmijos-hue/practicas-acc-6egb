@@ -246,8 +246,8 @@ const PRACTICA = {
     titulo: "Software educativo",
     descripcion: "Juego educativo elaborado en Pilas Engine como recurso educativo digital de la práctica.",
     plataforma: "Pilas Engine",
-    embed: "https://app.pilas-engine.com.ar/#/proyecto/491fee9f-1ad1-462f-bfa5-94d363f8f13f?sin_cabecera=true",
-    enlace: "https://app.pilas-engine.com.ar/#/proyecto/491fee9f-1ad1-462f-bfa5-94d363f8f13f",
+    embed: "",
+    enlace: "",
     proporcion: "4 / 3"
   }
 };
